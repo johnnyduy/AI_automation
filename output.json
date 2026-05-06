@@ -1,0 +1,12 @@
+[
+  {
+    "from": "clientA@gmail.com",
+    "category": "sales",
+    "reply": "Chào bạn, bên mình có cung cấp dịch vụ AI automation. Mình sẽ gửi báo giá chi tiết sớm nhất."
+  },
+  {
+    "from": "boss@company.com",
+    "category": "internal",
+    "reply": "Mình đã nhận được yêu cầu và sẽ gửi báo cáo trước deadline."
+  }
+]

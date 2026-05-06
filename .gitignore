@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+*.pyc
+.env
+FLUX.1-dev.py

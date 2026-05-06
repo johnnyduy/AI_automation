@@ -1,0 +1,12 @@
+[
+  {
+    "from": "clientA@gmail.com",
+    "subject": "Hỏi giá dịch vụ",
+    "body": "Chào bạn, bên bạn có cung cấp dịch vụ AI automation không? Giá thế nào?"
+  },
+  {
+    "from": "boss@company.com",
+    "subject": "Báo cáo gấp",
+    "body": "Gửi tôi báo cáo doanh thu tháng này trước 5h."
+  }
+]
